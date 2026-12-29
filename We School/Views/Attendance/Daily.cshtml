@@ -1,0 +1,38 @@
+@model DailyAttendanceViewModel
+@using DAL.Entities
+@{
+    ViewData["Title"] = L["Daily attendance"].Value;
+}
+<div class="page-heading"><div><span class="eyebrow">@L["ATTENDANCE"]</span><h1>@L["Daily attendance"]</h1><p class="text-secondary mb-0">@L["Select your class and date, then record each student's status."]</p></div></div>
+<form method="get" asp-action="Daily" class="filter-card row g-3 align-items-end mb-4">
+    <div class="col-md-5"><label class="form-label" for="classId">@L["Class"]</label><select class="form-select" id="classId" name="classId" asp-items="Model.Classes"><option value="">@L["Choose a class"]</option></select></div>
+    <div class="col-md-4"><label class="form-label" for="date">@L["Date"]</label><input class="form-control" id="date" name="date" type="date" value="@Model.Date.ToString("yyyy-MM-dd")" /></div>
+    <div class="col-md-3"><button class="btn btn-outline-primary w-100" type="submit">@L["Load students"]</button></div>
+</form>
+@if (Model.ClassId > 0)
+{
+    @if (Model.Students.Count == 0)
+    {
+        <div class="empty-state"><h2 class="h5">@L["No students in this class"]</h2><p class="text-secondary mb-0">@L["Add students before taking attendance."]</p></div>
+    }
+    else
+    {
+        <form asp-action="Daily" method="post" data-loading-indicator>
+            <input asp-for="ClassId" type="hidden" /><input asp-for="Date" type="hidden" />
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+            <div class="table-card table-responsive"><table class="table align-middle mb-0"><thead><tr><th>@L["Student"]</th><th>@L["Code"]</th><th>@L["Status"]</th><th>@L["Note (optional)"]</th></tr></thead><tbody>
+            @for (var index = 0; index < Model.Students.Count; index++)
+            {
+                var student = Model.Students[index];
+                <tr>
+                    <td class="fw-semibold">@student.StudentName<input type="hidden" name="Students[@index].StudentId" value="@student.StudentId" /></td>
+                    <td>@student.StudentCode</td>
+                    <td><select class="form-select" name="Students[@index].Status" aria-label="@L["Attendance status for {0}", student.StudentName]"><option value="">@L["Choose status"]</option><option value="1" selected="@(student.Status == AttendanceStatus.Present)">@L["Present"]</option><option value="2" selected="@(student.Status == AttendanceStatus.Absent)">@L["Absent"]</option><option value="3" selected="@(student.Status == AttendanceStatus.Late)">@L["Late"]</option><option value="4" selected="@(student.Status == AttendanceStatus.Excused)">@L["Excused"]</option></select></td>
+                    <td><input class="form-control" name="Students[@index].Note" value="@student.Note" maxlength="500" aria-label="@L["Note for {0}", student.StudentName]" /></td>
+                </tr>
+            }
+            </tbody></table></div>
+            <div class="d-flex justify-content-end mt-3"><button type="submit" class="btn btn-primary" data-loading-text="@L["Saving attendance..."]">@L["Save attendance"]</button></div>
+        </form>
+    }
+}

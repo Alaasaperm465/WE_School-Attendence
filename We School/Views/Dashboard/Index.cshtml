@@ -1,0 +1,18 @@
+@model BAL.DTOs.DashboardSummaryDto
+@{
+    ViewData["Title"] = L["Dashboard"].Value;
+}
+<div class="page-heading">
+    <div><span class="eyebrow">@L["YOUR TEACHING SPACE"]</span><h1>@L["Dashboard"]</h1><p class="text-secondary mb-0">@L["A quick overview of your classes and today's attendance."]</p></div>
+    <a class="btn btn-primary" asp-controller="Attendance" asp-action="Daily">@L["Take attendance"]</a>
+</div>
+<div class="row g-3 mb-4">
+    <div class="col-6 col-xl-3"><div class="stat-card"><span class="stat-label">@L["Your classes"]</span><strong>@Model.ClassCount</strong><a asp-controller="Classes" asp-action="Index">@L["Manage classes"] <span aria-hidden="true">→</span></a></div></div>
+    <div class="col-6 col-xl-3"><div class="stat-card"><span class="stat-label">@L["Your students"]</span><strong>@Model.StudentCount</strong><a asp-controller="Classes" asp-action="Index">@L["View class lists"] <span aria-hidden="true">→</span></a></div></div>
+    <div class="col-6 col-xl-3"><div class="stat-card"><span class="stat-label">@L["Present today"]</span><strong class="text-success">@Model.PresentToday</strong><span class="stat-foot">@L["Recorded so far"]</span></div></div>
+    <div class="col-6 col-xl-3"><div class="stat-card"><span class="stat-label">@L["Absent today"]</span><strong class="text-danger">@Model.AbsentToday</strong><span class="stat-foot">@L["Recorded so far"]</span></div></div>
+</div>
+<div class="panel-card">
+    <div class="d-flex justify-content-between align-items-center mb-3"><div><h2 class="h5 mb-1">@L["Today's other attendance"]</h2><p class="text-secondary mb-0">@L["Late and excused entries"]</p></div><a asp-controller="Reports" asp-action="Index" class="btn btn-outline-primary">@L["View reports"]</a></div>
+    <div class="d-flex gap-4 flex-wrap"><span><strong>@Model.LateToday</strong> @L["Late count"]</span><span><strong>@Model.ExcusedToday</strong> @L["Excused count"]</span></div>
+</div>

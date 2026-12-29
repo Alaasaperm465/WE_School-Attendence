@@ -1,0 +1,17 @@
+@model SchoolClassFormViewModel
+@{
+    var editing = Model.Id != 0;
+    ViewData["Title"] = L[editing ? "Edit class" : "Add class"].Value;
+}
+<div class="page-heading"><div><span class="eyebrow">@L["CLASS DETAILS"]</span><h1>@ViewData["Title"]</h1><p class="text-secondary mb-0">@L["Keep your class and academic year information up to date."]</p></div><a asp-action="Index" class="btn btn-outline-secondary">@L["Back to classes"]</a></div>
+<div class="form-card">
+    <form asp-action="@(editing ? "Edit" : "Create")" method="post">
+        <input asp-for="Id" type="hidden" />
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+        <div class="mb-3"><label asp-for="ClassName" class="form-label"></label><input asp-for="ClassName" class="form-control" /><span asp-validation-for="ClassName" class="text-danger"></span></div>
+        <div class="row"><div class="col-md-6 mb-3"><label asp-for="GradeLevel" class="form-label"></label><input asp-for="GradeLevel" class="form-control" /><span asp-validation-for="GradeLevel" class="text-danger"></span></div><div class="col-md-6 mb-3"><label asp-for="AcademicYear" class="form-label"></label><input asp-for="AcademicYear" class="form-control" placeholder="@L["2026-2027"]" /><span asp-validation-for="AcademicYear" class="text-danger"></span></div></div>
+        <div class="mb-4"><label asp-for="Description" class="form-label"></label><textarea asp-for="Description" class="form-control" rows="3"></textarea><span asp-validation-for="Description" class="text-danger"></span></div>
+        <button type="submit" class="btn btn-primary">@(editing ? L["Save changes"] : L["Create class"])</button>
+    </form>
+</div>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

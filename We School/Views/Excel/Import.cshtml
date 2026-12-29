@@ -1,0 +1,25 @@
+@model StudentImportViewModel
+@{
+    ViewData["Title"] = L["Import students"].Value;
+}
+<div class="page-heading"><div><span class="eyebrow">@L["EXCEL IMPORT"]</span><h1>@L["Import students"]</h1><p class="text-secondary mb-0">@L["Upload a completed .xlsx template. Invalid rows are skipped and listed below."]</p></div><a asp-action="Template" class="btn btn-outline-primary">@L["Download sample template"]</a></div>
+<div class="form-card">
+    <form asp-action="Import" method="post" enctype="multipart/form-data" data-loading-indicator>
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+        <div class="mb-3"><label asp-for="ClassId" class="form-label">@L["Import into class"]</label><select asp-for="ClassId" asp-items="Model.Classes" class="form-select"><option value="">@L["Choose a class"]</option></select><span asp-validation-for="ClassId" class="text-danger"></span></div>
+        <div class="mb-4"><label asp-for="File" class="form-label"></label><input asp-for="File" type="file" accept=".xlsx" class="form-control" /><span asp-validation-for="File" class="text-danger"></span><div class="form-text">@L["Maximum file size: 10 MB. Do not edit the template's column headings."]</div></div>
+        <button type="submit" class="btn btn-primary" data-loading-text="@L["Validating and importing..."]">@L["Validate and import"]</button>
+    </form>
+</div>
+@if (Model.ImportedCount.HasValue || Model.Errors.Count > 0)
+{
+    <div class="panel-card mt-4">
+        @if (Model.ImportedCount.HasValue) { <p class="mb-3"><strong>@Model.ImportedCount</strong> @L["{0} student row(s) imported.", Model.ImportedCount]</p> }
+        @if (Model.Errors.Count > 0)
+        {
+            <h2 class="h6">@L["Rows that need attention"]</h2><ul class="mb-0">
+            @foreach (var error in Model.Errors) { <li>@error</li> }
+            </ul>
+        }
+    </div>
+}

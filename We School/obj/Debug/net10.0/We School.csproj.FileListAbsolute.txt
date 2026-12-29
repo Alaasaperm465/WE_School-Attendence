@@ -1,0 +1,264 @@
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\appsettings.json
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\We School.staticwebassets.runtime.json
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\We School.staticwebassets.endpoints.json
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\We School.exe
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\We School.deps.json
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\We School.runtimeconfig.json
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\We School.runtimeconfig.dev.json
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\We School.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\We School.pdb
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.Identity.Client.Broker.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\linux-x64\native\libmsalruntime.so
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\osx-arm64\native\msalruntime_arm64.dylib
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\osx-x64\native\msalruntime.dylib
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\BAL.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\DAL.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\BAL.pdb
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\DAL.pdb
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.csproj.AssemblyReference.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.AssemblyInfoInputs.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.AssemblyInfo.cs
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.csproj.CoreCompileInputs.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.RazorAssemblyInfo.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.RazorAssemblyInfo.cs
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\scopedcss\bundle\We School.styles.css
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\scopedcss\projectbundle\We School.bundle.scp.css
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\xx63wlpiof-{0}-tchfgznwy8-tchfgznwy8.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\ah6to94q6j-{0}-874o34mdku-874o34mdku.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\vus7gmcz8y-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\7806t7xdzi-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\pv45cxnsj6-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\hx452qi9lz-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\4xfx4c00sw-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\l3ticssgl4-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\e94az5wzfj-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\bd857wnzpy-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\dm8kxpg6kb-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\qd8v430vs1-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\cnlchnzats-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\xr5rbpcx48-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\0qb2qnbxvh-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\wsos2fwvo1-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\wsioviudvq-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\btro7crgbi-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\zvzkfguf15-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\ok7pcsbpid-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\xx26c227j6-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\zzvbm1ig6f-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\7ow9yyn3y2-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\dsse0h5l2u-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\frvt67ephm-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\plicp4bbqj-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\0io6lwiqnw-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\1n24o2ec3n-{0}-06098lyss8-06098lyss8.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\wn77vd11cd-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\hpacscyksm-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\2wce1ki7av-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\d60xmnh6dv-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\chf1v13iif-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\63d4w2jb7l-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\5z1nm3kypk-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\fahffo1tz2-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\uduivhf4j7-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\58w5ts3eiq-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\588ew0xytr-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\45eo88rajf-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\amuz3oydrm-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\7lwrnrq9l8-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\g23e4opqj8-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\0ch2676h80-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\9hc5a3sr3n-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\ftnnpv21z7-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\tef7dg2cu7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\oysf4m1m37-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\k6izkk31qi-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\3qttluqbnv-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\xgu6xx5xck-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\uvbc211dga-{0}-356vix0kms-356vix0kms.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\oecmw06r4r-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\01xeprsg0d-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\gcttxwi1hp-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\so47v9sj9l-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\pw27ghsprd-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\hxywjnd3xu-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\omfdm0fwxd-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\a7vh4yn80o-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\0vg8i2l8gd-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\ghi42l042m-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\dcshx6ukp4-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\dzckbflqe5-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\epe98nkoyd-{0}-v1vy2to33n-v1vy2to33n.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\fq5nhwgok4-{0}-ysew0n4kjn-ysew0n4kjn.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\kdmmxsdv2k-{0}-u7gdxx1pv1-u7gdxx1pv1.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\2696bwjs8f-{0}-u7gdxx1pv1-u7gdxx1pv1.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.csproj.Up2Date
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.dll
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\refint\We School.dll
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.pdb
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.genruntimeconfig.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\ref\We School.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ClosedXML.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ClosedXML.Parser.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\DocumentFormat.OpenXml.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ExcelNumberFormat.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\RBush.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\SixLabors.Fonts.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.IO.Packaging.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Humanizer.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We_School.Resources.SharedResource.resources
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We_School.Resources.SharedResource.ar.resources
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.csproj.GenerateResource.cache
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\ar\We School.resources.dll
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\cqb6con4o6-{0}-spzrodt2zb-spzrodt2zb.gz
+C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ar\We School.resources.dll
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\6rtkvbduio-{0}-wzwq7hwvjg-wzwq7hwvjg.gz

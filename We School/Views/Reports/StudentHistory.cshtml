@@ -1,0 +1,18 @@
+@model StudentHistoryViewModel
+@{
+    ViewData["Title"] = L["Student attendance history"].Value;
+}
+<div class="page-heading"><div><span class="eyebrow">@L["STUDENT HISTORY"]</span><h1>@Model.Student.FullName</h1><p class="text-secondary mb-0">@L["Student code: {0}", Model.Student.StudentCode]</p></div><a asp-controller="Students" asp-action="Index" asp-route-classId="@Model.Student.ClassId" class="btn btn-outline-secondary">@L["Back to students"]</a></div>
+@if (Model.Records.Count == 0)
+{
+    <div class="empty-state"><h2 class="h5">@L["No attendance history"]</h2><p class="text-secondary mb-0">@L["No attendance has been recorded for this student yet."]</p></div>
+}
+else
+{
+    <div class="table-card table-responsive"><table class="table align-middle mb-0"><thead><tr><th>@L["Date"]</th><th>@L["Status"]</th><th>@L["Note"]</th></tr></thead><tbody>
+    @foreach (var record in Model.Records)
+    {
+        <tr><td>@record.Date.ToString("d")</td><td>@(record.Status is { } status ? L[status.ToString()].Value : "—")</td><td>@(record.Note ?? "—")</td></tr>
+    }
+    </tbody></table></div>
+}

@@ -1,0 +1,85 @@
+﻿@using System.Globalization
+@{
+    var culture = CultureInfo.CurrentUICulture;
+    var returnUrl = $"{Context.Request.Path}{Context.Request.QueryString}";
+}
+<!DOCTYPE html>
+<html lang="@culture.Name" dir="@(culture.TextInfo.IsRightToLeft ? "rtl" : "ltr")" data-loading-text="@L["Working..."]">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - We School</title>
+    <script>
+        (() => {
+            const saved = localStorage.getItem("we-school-theme");
+            const theme = saved === "light" || saved === "dark"
+                ? saved
+                : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.dataset.theme = theme;
+        })();
+    </script>
+    @if (culture.TextInfo.IsRightToLeft)
+    {
+        <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.rtl.min.css" />
+    }
+    else
+    {
+        <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    }
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/app.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="container-fluid d-flex align-items-center justify-content-between">
+            <a class="brand" asp-controller="Home" asp-action="Index"><span class="brand-mark">W</span> We School</a>
+            <div class="topbar-actions d-flex align-items-center gap-2">
+                <form asp-controller="Localization" asp-action="SetLanguage" method="post" class="language-switcher">
+                    <input type="hidden" name="returnUrl" value="@returnUrl" />
+                    <label class="visually-hidden" for="language">@L["Language"]</label>
+                    <select id="language" name="culture" class="form-select form-select-sm" aria-label="@L["Language"]" onchange="this.form.submit()">
+                        <option value="en-US" selected="@(culture.Name == "en-US")">English</option>
+                        <option value="ar" selected="@(culture.Name == "ar")">العربية</option>
+                    </select>
+                </form>
+                <button type="button" class="btn btn-sm btn-outline-secondary theme-toggle" data-theme-toggle
+                        data-theme-light-label="@L["Switch to light mode"]"
+                        data-theme-dark-label="@L["Switch to dark mode"]">
+                    <span data-theme-icon aria-hidden="true"></span><span data-theme-text></span>
+                </button>
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <span class="d-none d-sm-inline text-secondary">@User.Identity.Name</span>
+                    <form asp-controller="Account" asp-action="Logout" method="post"><button type="submit" class="btn btn-sm btn-outline-secondary">@L["Sign out"]</button></form>
+                }
+                else
+                {
+                    <a class="btn btn-sm btn-outline-primary" asp-controller="Account" asp-action="Login">@L["Sign in"]</a>
+                    <a class="btn btn-sm btn-primary" asp-controller="Account" asp-action="Register">@L["Register"]</a>
+                }
+            </div>
+        </div>
+    </header>
+    <div class="app-shell">
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <aside class="sidebar" aria-label="@L["Main navigation"]">
+                <span class="sidebar-label">@L["WORKSPACE"]</span>
+                <a asp-controller="Dashboard" asp-action="Index">@L["Overview"]</a>
+                <a asp-controller="Classes" asp-action="Index">@L["My classes"]</a>
+                <a asp-controller="Attendance" asp-action="Daily">@L["Daily attendance"]</a>
+                <a asp-controller="Reports" asp-action="Index">@L["Reports"]</a>
+            </aside>
+        }
+        <main class="main-content">
+            @if (TempData["Success"] is string success) { <div class="alert alert-success alert-dismissible fade show" role="alert">@success<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="@L["Close"]"></button></div> }
+            @if (TempData["Error"] is string error) { <div class="alert alert-danger alert-dismissible fade show" role="alert">@error<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="@L["Close"]"></button></div> }
+            @RenderBody()
+        </main>
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/app.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

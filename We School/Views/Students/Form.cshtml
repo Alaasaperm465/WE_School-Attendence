@@ -1,0 +1,18 @@
+@model StudentFormViewModel
+@{
+    var editing = Model.Id != 0;
+    ViewData["Title"] = L[editing ? "Edit student" : "Add student"].Value;
+}
+<div class="page-heading"><div><span class="eyebrow">@L["STUDENT DETAILS"]</span><h1>@ViewData["Title"]</h1><p class="text-secondary mb-0">@L["Student codes must be unique within a class."]</p></div><a asp-controller="Students" asp-action="Index" asp-route-classId="@Model.ClassId" class="btn btn-outline-secondary">@L["Back to students"]</a></div>
+<div class="form-card">
+    <form asp-action="@(editing ? "Edit" : "Create")" method="post">
+        <input asp-for="Id" type="hidden" />
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+        <div class="mb-3"><label asp-for="ClassId" class="form-label">@L["Class"]</label><select asp-for="ClassId" asp-items="Model.Classes" class="form-select"><option value="">@L["Choose a class"]</option></select><span asp-validation-for="ClassId" class="text-danger"></span></div>
+        <div class="mb-3"><label asp-for="FullName" class="form-label"></label><input asp-for="FullName" class="form-control" /><span asp-validation-for="FullName" class="text-danger"></span></div>
+        <div class="mb-3"><label asp-for="StudentCode" class="form-label"></label><input asp-for="StudentCode" class="form-control" /><span asp-validation-for="StudentCode" class="text-danger"></span></div>
+        <div class="row"><div class="col-md-6 mb-3"><label asp-for="PhoneNumber" class="form-label"></label><input asp-for="PhoneNumber" class="form-control" /><span asp-validation-for="PhoneNumber" class="text-danger"></span></div><div class="col-md-6 mb-4"><label asp-for="ParentPhoneNumber" class="form-label"></label><input asp-for="ParentPhoneNumber" class="form-control" /><span asp-validation-for="ParentPhoneNumber" class="text-danger"></span></div></div>
+        <button type="submit" class="btn btn-primary">@(editing ? L["Save changes"] : L["Add student"])</button>
+    </form>
+</div>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

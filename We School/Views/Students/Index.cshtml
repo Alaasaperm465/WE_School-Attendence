@@ -1,0 +1,19 @@
+@model StudentListViewModel
+@{
+    ViewData["Title"] = L["Students"].Value;
+}
+<div class="page-heading"><div><span class="eyebrow">@Model.ClassName</span><h1>@L["Students"]</h1><p class="text-secondary mb-0">@L["Search and manage students in this class."]</p></div><div class="d-flex gap-2 flex-wrap"><a asp-controller="Excel" asp-action="Import" asp-route-classId="@Model.ClassId" class="btn btn-outline-primary">@L["Import Excel"]</a><a asp-controller="Excel" asp-action="ExportStudents" asp-route-classId="@Model.ClassId" class="btn btn-outline-secondary">@L["Export Excel"]</a><a asp-action="Create" asp-route-classId="@Model.ClassId" class="btn btn-primary">@L["Add a student"]</a></div></div>
+<form method="get" class="search-bar mb-3"><input type="hidden" name="classId" value="@Model.ClassId" /><input class="form-control" type="search" name="search" value="@Model.Search" placeholder="@L["Search name or student code"]" aria-label="@L["Search students"]" /><button class="btn btn-outline-primary" type="submit">@L["Search"]</button>@if (!string.IsNullOrWhiteSpace(Model.Search)) { <a asp-action="Index" asp-route-classId="@Model.ClassId" class="btn btn-link">@L["Clear"]</a> }</form>
+@if (Model.Students.Count == 0)
+{
+    <div class="empty-state"><h2 class="h5">@L["No students found"]</h2><p class="text-secondary">@L["Add a student or try a different search."]</p></div>
+}
+else
+{
+    <div class="table-card table-responsive"><table class="table align-middle mb-0"><thead><tr><th>@L["Student"]</th><th>@L["Code"]</th><th>@L["Phone"]</th><th>@L["Parent phone"]</th><th class="text-end">@L["Actions"]</th></tr></thead><tbody>
+    @foreach (var student in Model.Students)
+    {
+        <tr><td class="fw-semibold">@student.FullName</td><td>@student.StudentCode</td><td>@(student.PhoneNumber ?? "—")</td><td>@(student.ParentPhoneNumber ?? "—")</td><td class="text-end text-nowrap"><a asp-controller="Reports" asp-action="StudentHistory" asp-route-id="@student.Id" class="btn btn-sm btn-outline-secondary">@L["History"]</a> <a asp-action="Edit" asp-route-id="@student.Id" class="btn btn-sm btn-outline-primary">@L["Edit"]</a> <form asp-action="Delete" asp-route-id="@student.Id" asp-route-classId="@Model.ClassId" method="post" class="d-inline" onsubmit="return confirm('@L["Delete this student? Students with attendance history cannot be deleted."]');"><button class="btn btn-sm btn-outline-danger" type="submit">@L["Delete"]</button></form></td></tr>
+    }
+    </tbody></table></div>
+}

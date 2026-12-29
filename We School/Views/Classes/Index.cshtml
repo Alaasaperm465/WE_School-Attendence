@@ -1,0 +1,18 @@
+@model ClassListViewModel
+@{
+    ViewData["Title"] = L["My classes"].Value;
+}
+<div class="page-heading"><div><span class="eyebrow">@L["ORGANIZE"]</span><h1>@L["My classes"]</h1><p class="text-secondary mb-0">@L["Create and manage the classes you teach."]</p></div><a asp-action="Create" class="btn btn-primary">@L["Add a class"]</a></div>
+@if (Model.Classes.Count == 0)
+{
+    <div class="empty-state"><h2 class="h5">@L["No classes yet"]</h2><p class="text-secondary">@L["Create a class to start adding students and taking attendance."]</p><a asp-action="Create" class="btn btn-primary">@L["Create your first class"]</a></div>
+}
+else
+{
+    <div class="table-card table-responsive"><table class="table align-middle mb-0"><thead><tr><th>@L["Class"]</th><th>@L["Grade / level"]</th><th>@L["Academic year"]</th><th>@L["Description"]</th><th class="text-end">@L["Actions"]</th></tr></thead><tbody>
+    @foreach (var schoolClass in Model.Classes)
+    {
+        <tr><td class="fw-semibold">@schoolClass.ClassName</td><td>@schoolClass.GradeLevel</td><td>@schoolClass.AcademicYear</td><td>@(string.IsNullOrWhiteSpace(schoolClass.Description) ? "—" : schoolClass.Description)</td><td class="text-end text-nowrap"><a asp-controller="Students" asp-action="Index" asp-route-classId="@schoolClass.Id" class="btn btn-sm btn-outline-secondary">@L["Students"]</a> <a asp-action="Edit" asp-route-id="@schoolClass.Id" class="btn btn-sm btn-outline-primary">@L["Edit"]</a> <form asp-action="Delete" asp-route-id="@schoolClass.Id" method="post" class="d-inline" onsubmit="return confirm('@L["Delete this class? Only empty classes can be deleted."]');"><button class="btn btn-sm btn-outline-danger" type="submit">@L["Delete"]</button></form></td></tr>
+    }
+    </tbody></table></div>
+}

@@ -1,0 +1,18 @@
+@model RegisterViewModel
+@{
+    ViewData["Title"] = L["Create account"].Value;
+}
+<div class="auth-card">
+    <h1 class="h3 mb-2">@L["Create your teacher account"]</h1>
+    <p class="text-secondary mb-4">@L["Set up a private workspace for your classes and attendance."]</p>
+    <form asp-action="Register" method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+        <div class="mb-3"><label asp-for="DisplayName" class="form-label"></label><input asp-for="DisplayName" class="form-control" autocomplete="name" /><span asp-validation-for="DisplayName" class="text-danger"></span></div>
+        <div class="mb-3"><label asp-for="Email" class="form-label"></label><input asp-for="Email" class="form-control" autocomplete="email" /><span asp-validation-for="Email" class="text-danger"></span></div>
+        <div class="mb-3"><label asp-for="Password" class="form-label"></label><input asp-for="Password" class="form-control" autocomplete="new-password" /><span asp-validation-for="Password" class="text-danger"></span></div>
+        <div class="mb-4"><label asp-for="ConfirmPassword" class="form-label"></label><input asp-for="ConfirmPassword" class="form-control" autocomplete="new-password" /><span asp-validation-for="ConfirmPassword" class="text-danger"></span></div>
+        <button type="submit" class="btn btn-primary w-100">@L["Create account"]</button>
+    </form>
+    <p class="text-center mt-3 mb-0">@L["Already registered?"] <a asp-action="Login">@L["Sign in"]</a></p>
+</div>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

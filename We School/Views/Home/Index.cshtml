@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = L["Welcome"].Value;
+}
+<section class="welcome-panel">
+    <span class="eyebrow">@L["SCHOOL ATTENDANCE, SIMPLIFIED"]</span>
+    <h1>@L["More time for teaching."]<br /><span>@L["Less time on paperwork."]</span></h1>
+    <p>@L["Keep your classes organized, record attendance in seconds, and see clear reports in one private workspace built for teachers."]</p>
+    <div class="d-flex gap-2 flex-wrap"><a class="btn btn-primary btn-lg" asp-controller="Account" asp-action="Register">@L["Create teacher account"]</a><a class="btn btn-outline-primary btn-lg" asp-controller="Account" asp-action="Login">@L["Sign in"]</a></div>
+</section>
+<div class="row g-3 mt-4"><div class="col-md-4"><div class="feature-card"><h2 class="h5">@L["Your own classes"]</h2><p class="mb-0">@L["Manage your classes and student lists in a private account."]</p></div></div><div class="col-md-4"><div class="feature-card"><h2 class="h5">@L["Daily attendance"]</h2><p class="mb-0">@L["Record present, absent, late, and excused statuses."]</p></div></div><div class="col-md-4"><div class="feature-card"><h2 class="h5">@L["Clear reports"]</h2><p class="mb-0">@L["Review attendance history and totals across a date range."]</p></div></div></div>

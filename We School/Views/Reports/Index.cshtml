@@ -1,0 +1,147 @@
+@model AttendanceReportViewModel
+@{
+    ViewData["Title"] = L["Attendance reports"].Value;
+}
+<div class="page-heading"><div><span class="eyebrow">@L["INSIGHTS"]</span><h1>@L["Attendance reports"]</h1><p class="text-secondary mb-0">@L["Review attendance totals for one of your classes and a date range."]</p></div></div>
+<div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+<form method="get" asp-action="Index" class="filter-card row g-3 align-items-end mb-4">
+    <div class="col-md-4"><label class="form-label" for="classId">@L["Class"]</label><select class="form-select" id="classId" name="classId" asp-items="Model.Classes"><option value="">@L["Choose a class"]</option></select></div>
+    <div class="col-md-3"><label class="form-label" for="from">@L["From"]</label><input class="form-control" id="from" name="from" type="date" value="@Model.From.ToString("yyyy-MM-dd")" /></div>
+    <div class="col-md-3"><label class="form-label" for="to">@L["To"]</label><input class="form-control" id="to" name="to" type="date" value="@Model.To.ToString("yyyy-MM-dd")" /></div>
+    <div class="col-md-2"><button class="btn btn-primary w-100" type="submit">@L["Show report"]</button></div>
+</form>
+@if (Model.Report is not null)
+{
+    var report = Model.Report;
+    <div class="row g-3 mb-4">
+        <div class="col-6 col-lg"><div class="mini-stat"><span>@L["Present"]</span><strong class="text-success">@report.PresentCount</strong></div></div>
+        <div class="col-6 col-lg"><div class="mini-stat"><span>@L["Absent"]</span><strong class="text-danger">@report.AbsentCount</strong></div></div>
+        <div class="col-6 col-lg"><div class="mini-stat"><span>@L["Late"]</span><strong class="text-warning-emphasis">@report.LateCount</strong></div></div>
+        <div class="col-6 col-lg"><div class="mini-stat"><span>@L["Excused"]</span><strong>@report.ExcusedCount</strong></div></div>
+        <div class="col-12 col-lg"><div class="mini-stat"><span>@L["Attendance rate*"]</span><strong>@report.AttendancePercentage.ToString("0.0")%</strong></div></div>
+    </div>
+    <div class="d-flex justify-content-between align-items-end gap-3 flex-wrap mb-3">
+        <p class="small text-secondary mb-0">@L["* Present and late records divided by all recorded attendance entries in this range."]</p>
+        <div class="d-flex align-items-end gap-2 flex-wrap ms-auto">
+            <div>
+                <label class="form-label mb-1" for="attendanceStatusFilter">@L["Filter by status"]</label>
+                <select class="form-select" id="attendanceStatusFilter" aria-label="@L["Filter by status"]">
+                    <option value="">@L["All statuses"]</option>
+                    @foreach (var status in Enum.GetValues<DAL.Entities.AttendanceStatus>())
+                    {
+                        <option value="@status">@L[status.ToString()]</option>
+                    }
+                </select>
+            </div>
+            <a asp-controller="Excel" asp-action="ExportAttendance" asp-route-classId="@Model.ClassId" asp-route-from="@Model.From.ToString("yyyy-MM-dd")" asp-route-to="@Model.To.ToString("yyyy-MM-dd")" class="btn btn-outline-primary">@L["Export attendance Excel"]</a>
+        </div>
+    </div>
+    @if (report.Students.Count == 0)
+    {
+        <div class="empty-state"><h2 class="h5">@L["No students in this class"]</h2></div>
+    }
+    else
+    {
+        <div class="table-card attendance-report-scroll" tabindex="0" role="region" aria-label="@L["Attendance reports"]">
+            <table class="table attendance-report-table align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>@L["Student"]</th>
+                        <th>@L["Code"]</th>
+                        @foreach (var date in report.Dates)
+                        { <th class="text-nowrap">@date.ToString("d")</th> }</tr>
+                </thead>
+                <tbody>
+                    @foreach (var student in report.Students)
+                    {
+                        var statuses = string.Join(",", student.Days.Where(day => day.Status.HasValue).Select(day => day.Status.GetValueOrDefault().ToString()));
+                        <tr data-attendance-student-row data-attendance-statuses="@statuses">
+                            <td class="fw-semibold"><a asp-action="StudentHistory" asp-route-id="@student.StudentId">@student.StudentName</a></td>
+                            <td>@student.StudentCode</td>
+                            
+                            @foreach (var day in student.Days)
+                            {
+                                <td>
+                                    @(day.Status is { } status ? L[status.ToString()].Value : "—")
+                                    @if (!string.IsNullOrWhiteSpace(day.Note))
+                                    {
+                                        <small class="d-block text-secondary">@day.Note</small>
+                                    }
+                                </td>
+                            }
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+        <div class="empty-state mt-3" data-attendance-filter-empty hidden><p class="text-secondary mb-0">@L["No students match this status."]</p></div>
+        <nav class="d-flex justify-content-center align-items-center gap-3 mt-3" aria-label="@L["Report pagination"]" data-attendance-pagination hidden>
+            <button type="button" class="btn btn-outline-primary" data-attendance-previous disabled>@L["Previous"]</button>
+            <span class="small text-secondary" data-attendance-page-info data-page-template="@L["Page {0} of {1}"]"></span>
+            <button type="button" class="btn btn-outline-primary" data-attendance-next disabled>@L["Next"]</button>
+        </nav>
+    }
+}
+
+@section Scripts {
+    <script>
+        (() => {
+            const filter = document.getElementById("attendanceStatusFilter");
+            const emptyMessage = document.querySelector("[data-attendance-filter-empty]");
+            const pagination = document.querySelector("[data-attendance-pagination]");
+            const previousButton = document.querySelector("[data-attendance-previous]");
+            const nextButton = document.querySelector("[data-attendance-next]");
+            const pageInfo = document.querySelector("[data-attendance-page-info]");
+            if (!(filter instanceof HTMLSelectElement)
+                || !(emptyMessage instanceof HTMLElement)
+                || !(pagination instanceof HTMLElement)
+                || !(previousButton instanceof HTMLButtonElement)
+                || !(nextButton instanceof HTMLButtonElement)
+                || !(pageInfo instanceof HTMLElement)) return;
+
+            const pageSize = 20;
+            const rows = Array.from(document.querySelectorAll("[data-attendance-student-row]"));
+            const pageTemplate = pageInfo.dataset.pageTemplate || "{0} / {1}";
+            let currentPage = 0;
+            const renderPage = () => {
+                const selectedStatus = filter.value;
+                const matchingRows = rows.filter(row => {
+                    if (!(row instanceof HTMLTableRowElement)) return false;
+                    const statuses = (row.dataset.attendanceStatuses || "").split(",");
+                    return !selectedStatus || statuses.includes(selectedStatus);
+                });
+                const pageCount = Math.max(1, Math.ceil(matchingRows.length / pageSize));
+                currentPage = Math.min(currentPage, pageCount - 1);
+                const firstVisibleIndex = currentPage * pageSize;
+                const lastVisibleIndex = firstVisibleIndex + pageSize;
+                const visibleRows = new Set(matchingRows.slice(firstVisibleIndex, lastVisibleIndex));
+
+                for (const row of rows) {
+                    if (row instanceof HTMLTableRowElement) row.hidden = !visibleRows.has(row);
+                }
+
+                emptyMessage.hidden = matchingRows.length > 0;
+                pagination.hidden = matchingRows.length <= pageSize;
+                previousButton.disabled = currentPage === 0;
+                nextButton.disabled = currentPage >= pageCount - 1;
+                pageInfo.textContent = pageTemplate
+                    .replace("{0}", String(currentPage + 1))
+                    .replace("{1}", String(pageCount));
+            };
+
+            filter.addEventListener("change", () => {
+                currentPage = 0;
+                renderPage();
+            });
+            previousButton.addEventListener("click", () => {
+                currentPage--;
+                renderPage();
+            });
+            nextButton.addEventListener("click", () => {
+                currentPage++;
+                renderPage();
+            });
+            renderPage();
+        })();
+    </script>
+}
