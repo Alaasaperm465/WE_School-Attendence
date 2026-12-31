@@ -52,3 +52,48 @@ public sealed record DashboardSummaryDto(
     int AbsentToday,
     int LateToday,
     int ExcusedToday);
+
+// Admin DTOs
+public sealed record UserDto(
+    string Id,
+    string UserName,
+    string Email,
+    string DisplayName,
+    string? Role);
+
+public sealed record TeacherDto(
+    string Id,
+    string DisplayName,
+    string Email,
+    IReadOnlyList<SchoolClassDto> AssignedClasses);
+
+// Role and Authorization DTOs
+public sealed record RoleDto(
+    string Id,
+    string Name,
+    string? Description);
+
+public sealed record UserRoleAssignmentDto(
+    string UserId,
+    string UserName,
+    string Email,
+    string DisplayName,
+    string RoleId,
+    string RoleName);
+
+public sealed record UserAuthorizationDto(
+    string UserId,
+    string UserName,
+    string Email,
+    string DisplayName,
+    IReadOnlyList<string> Roles,
+    bool IsAdmin,
+    bool IsTeacher,
+    bool IsStudent);
+
+public sealed record RoleUserAssignmentDto(
+    string RoleId,
+    string RoleName,
+    int UserCount,
+    IReadOnlyList<UserDto> Users);
+

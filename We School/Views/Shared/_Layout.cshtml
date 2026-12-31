@@ -69,6 +69,11 @@
                 <a asp-controller="Classes" asp-action="Index">@L["My classes"]</a>
                 <a asp-controller="Attendance" asp-action="Daily">@L["Daily attendance"]</a>
                 <a asp-controller="Reports" asp-action="Index">@L["Reports"]</a>
+                @if (User.IsInRole("Admin"))
+                {
+                    <span class="sidebar-label mt-3">@L["ADMINISTRATION"]</span>
+                    <a asp-controller="Admin" asp-action="Index">@L["Admin Management"]</a>
+                }
             </aside>
         }
         <main class="main-content">

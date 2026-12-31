@@ -84,7 +84,6 @@ C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\scopedcss\View
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\scopedcss\bundle\We School.styles.css
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\scopedcss\projectbundle\We School.bundle.scp.css
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\xx63wlpiof-{0}-tchfgznwy8-tchfgznwy8.gz
-C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\ah6to94q6j-{0}-874o34mdku-874o34mdku.gz
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\vus7gmcz8y-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\7806t7xdzi-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\pv45cxnsj6-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
@@ -254,7 +253,6 @@ C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ru\Microsoft.C
 C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
-C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We_School.Resources.SharedResource.resources
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We_School.Resources.SharedResource.ar.resources
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.csproj.GenerateResource.cache
@@ -262,3 +260,6 @@ C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\ar\We School.r
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\cqb6con4o6-{0}-spzrodt2zb-spzrodt2zb.gz
 C:\Users\lotus\source\repos\We School\We School\bin\Debug\net10.0\ar\We School.resources.dll
 C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\6rtkvbduio-{0}-wzwq7hwvjg-wzwq7hwvjg.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\We School.sourcelink.json
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\compressed\ah6to94q6j-{0}-h48k6v444x-h48k6v444x.gz
+C:\Users\lotus\source\repos\We School\We School\obj\Debug\net10.0\ar\We School.resources.cs

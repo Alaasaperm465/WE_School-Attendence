@@ -11,3 +11,4 @@ C:\Users\lotus\source\repos\We School\DAL\obj\Debug\net10.0\refint\DAL.dll
 C:\Users\lotus\source\repos\We School\DAL\obj\Debug\net10.0\DAL.pdb
 C:\Users\lotus\source\repos\We School\DAL\obj\Debug\net10.0\ref\DAL.dll
 C:\Users\lotus\source\repos\We School\DAL\obj\Debug\net10.0\DAL.csproj.Up2Date
+C:\Users\lotus\source\repos\We School\DAL\obj\Debug\net10.0\DAL.sourcelink.json

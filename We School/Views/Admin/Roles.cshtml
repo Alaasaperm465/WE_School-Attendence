@@ -1,0 +1,51 @@
+@model RoleListViewModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> L
+
+@{
+    ViewData["Title"] = L["Role Management"];
+}
+
+<div class="container-lg py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1>@L["Role Management"]</h1>
+        <div class="btn-group gap-2">
+            <a asp-action="Authorization" class="btn btn-outline-secondary">@L["View Authorizations"]</a>
+            <a asp-action="Index" class="btn btn-outline-secondary">@L["Back to Dashboard"]</a>
+        </div>
+    </div>
+
+    <div class="alert alert-info">
+        @L["Overview of all roles and their assigned users."]
+    </div>
+
+    @if (!Model.Roles.Any())
+    {
+        <div class="alert alert-warning">
+            @L["No roles found."]
+        </div>
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var role in Model.Roles)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">@role.Name</h5>
+                            <p class="card-text text-muted">
+                                @role.UserCount @L["user(s) assigned"]
+                            </p>
+                        </div>
+                        <div class="card-footer bg-light">
+                            <a asp-action="RoleDetail" asp-route-roleId="@role.Id" class="btn btn-sm btn-primary w-100">
+                                @L["View Users"]
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

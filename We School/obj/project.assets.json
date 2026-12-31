@@ -1206,7 +1206,8 @@
         "framework": ".NETCoreApp,Version=v10.0",
         "dependencies": {
           "ClosedXML": "0.105.1",
-          "DAL": "1.0.0"
+          "DAL": "1.0.0",
+          "Microsoft.EntityFrameworkCore": "10.0.16"
         },
         "compile": {
           "bin/placeholder/BAL.dll": {}

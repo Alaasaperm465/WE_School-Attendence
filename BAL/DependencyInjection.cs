@@ -16,6 +16,8 @@ public static class DependencyInjection
         services.AddScoped<IAttendanceService, AttendanceService>();
         services.AddScoped<IDashboardService, DashboardService>();
         services.AddScoped<IStudentSpreadsheetService, StudentSpreadsheetService>();
+        services.AddScoped<IAdminService, AdminService>();
+        services.AddScoped<IRoleAuthorizationService, RoleAuthorizationService>();
         return services;
     }
 }

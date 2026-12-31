@@ -12,6 +12,9 @@ public sealed class SchoolClassService(
     public async Task<IReadOnlyList<SchoolClassDto>> GetForTeacherAsync(string teacherId, CancellationToken cancellationToken = default) =>
         (await classes.GetForTeacherAsync(teacherId, cancellationToken)).Select(Map).ToList();
 
+    public async Task<IReadOnlyList<SchoolClassDto>> GetAllClassesAsync(CancellationToken cancellationToken = default) =>
+        (await classes.GetAllAsync(cancellationToken)).Select(Map).ToList();
+
     public async Task<SchoolClassDto?> GetAsync(int classId, string teacherId, CancellationToken cancellationToken = default)
     {
         var schoolClass = await classes.GetForTeacherAsync(classId, teacherId, cancellationToken);

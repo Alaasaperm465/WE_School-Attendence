@@ -9,6 +9,10 @@
   <data name="Register" xml:space="preserve"><value>إنشاء حساب</value></data>
   <data name="Main navigation" xml:space="preserve"><value>التنقل الرئيسي</value></data>
   <data name="WORKSPACE" xml:space="preserve"><value>مساحة العمل</value></data>
+  <data name="Administrators" xml:space="preserve"><value>المسؤولون</value></data>
+  <data name="No administrators found." xml:space="preserve"><value>لم يتم العثور على مسؤولين.</value></data>
+  <data name="Password is required." xml:space="preserve"><value>كلمة المرور مطلوبة.</value></data>
+  <data name="Password confirmation is required." xml:space="preserve"><value>تأكيد كلمة المرور مطلوب.</value></data>
   <data name="Overview" xml:space="preserve"><value>نظرة عامة</value></data>
   <data name="My classes" xml:space="preserve"><value>فصولي</value></data>
   <data name="Daily attendance" xml:space="preserve"><value>الحضور اليومي</value></data>
@@ -232,4 +236,72 @@
   <data name="The field ParentPhoneNumber must be a phone number." xml:space="preserve"><value>يجب إدخال رقم هاتف ولي أمر صالح.</value></data>
   <data name="The field PhoneNumber must be a string with a maximum length of 30." xml:space="preserve"><value>يجب ألا يتجاوز رقم الهاتف 30 حرفاً.</value></data>
   <data name="The field ParentPhoneNumber must be a string with a maximum length of 30." xml:space="preserve"><value>يجب ألا يتجاوز رقم هاتف ولي الأمر 30 حرفاً.</value></data>
+  <data name="Admin Management" xml:space="preserve"><value>إدارة المسؤولين</value></data>
+  <data name="ADMINISTRATION" xml:space="preserve"><value>الإدارة</value></data>
+  <data name="Add New Admin" xml:space="preserve"><value>إضافة مسؤول جديد</value></data>
+  <data name="Add New User" xml:space="preserve"><value>إضافة مستخدم جديد</value></data>
+  <data name="Manage Users" xml:space="preserve"><value>إدارة المستخدمين</value></data>
+  <data name="Teacher Name" xml:space="preserve"><value>اسم المعلم</value></data>
+  <data name="Assigned Classes" xml:space="preserve"><value>الفصول المسندة</value></data>
+  <data name="Assign Classes" xml:space="preserve"><value>إسناد الفصول</value></data>
+  <data name="No teachers found. Create a user with Teacher role first." xml:space="preserve"><value>لا يوجد معلمون. أنشئ مستخدماً بدور معلم أولاً.</value></data>
+  <data name="class(es)" xml:space="preserve"><value>فصل/فصول</value></data>
+  <data name="Name" xml:space="preserve"><value>الاسم</value></data>
+  <data name="Role" xml:space="preserve"><value>الدور</value></data>
+  <data name="No users found." xml:space="preserve"><value>لم يتم العثور على مستخدمين.</value></data>
+  <data name="New Password (optional)" xml:space="preserve"><value>كلمة المرور الجديدة (اختياري)</value></data>
+  <data name="Select a role" xml:space="preserve"><value>اختر دوراً</value></data>
+  <data name="Save" xml:space="preserve"><value>حفظ</value></data>
+  <data name="Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Back" xml:space="preserve"><value>رجوع</value></data>
+  <data name="User created successfully." xml:space="preserve"><value>تم إنشاء المستخدم بنجاح.</value></data>
+  <data name="Admin account created successfully." xml:space="preserve"><value>تم إنشاء حساب المسؤول بنجاح.</value></data>
+  <data name="User updated successfully." xml:space="preserve"><value>تم تحديث المستخدم بنجاح.</value></data>
+  <data name="User deleted successfully." xml:space="preserve"><value>تم حذف المستخدم بنجاح.</value></data>
+  <data name="Cannot delete your own account." xml:space="preserve"><value>لا يمكنك حذف حسابك الخاص.</value></data>
+  <data name="Failed to assign class." xml:space="preserve"><value>تعذر إسناد الفصل.</value></data>
+  <data name="Class assigned successfully." xml:space="preserve"><value>تم إسناد الفصل بنجاح.</value></data>
+  <data name="Class removed successfully." xml:space="preserve"><value>تمت إزالة الفصل بنجاح.</value></data>
+  <data name="Failed to remove class." xml:space="preserve"><value>تعذرت إزالة الفصل.</value></data>
+  <data name="This account will be created with Admin role." xml:space="preserve"><value>سيُنشأ هذا الحساب بدور مسؤول.</value></data>
+  <data name="Create Admin" xml:space="preserve"><value>إنشاء مسؤول</value></data>
+  <data name="Edit User" xml:space="preserve"><value>تعديل المستخدم</value></data>
+  <data name="No classes assigned yet." xml:space="preserve"><value>لم يتم إسناد أي فصول بعد.</value></data>
+  <data name="All classes have been assigned." xml:space="preserve"><value>تم إسناد جميع الفصول.</value></data>
+  <data name="Available Classes" xml:space="preserve"><value>الفصول المتاحة</value></data>
+  <data name="Select a class to assign" xml:space="preserve"><value>اختر فصلاً لإسناده</value></data>
+  <data name="Assign Class" xml:space="preserve"><value>إسناد الفصل</value></data>
+  <data name="Remove" xml:space="preserve"><value>إزالة</value></data>
+  <data name="Are you sure?" xml:space="preserve"><value>هل أنت متأكد؟</value></data>
+  <data name="User Authorizations" xml:space="preserve"><value>صلاحيات المستخدمين</value></data>
+  <data name="This page shows all users and their assigned roles for authorization management." xml:space="preserve"><value>تعرض هذه الصفحة جميع المستخدمين وأدوارهم المسندة لإدارة الصلاحيات.</value></data>
+  <data name="Authorization Level" xml:space="preserve"><value>مستوى الصلاحية</value></data>
+  <data name="No roles" xml:space="preserve"><value>لا توجد أدوار</value></data>
+  <data name="Edit Roles" xml:space="preserve"><value>تعديل الأدوار</value></data>
+  <data name="Role Management" xml:space="preserve"><value>إدارة الأدوار</value></data>
+  <data name="Overview of all roles and their assigned users." xml:space="preserve"><value>نظرة عامة على الأدوار والمستخدمين المسندين إليها.</value></data>
+  <data name="View Authorizations" xml:space="preserve"><value>عرض الصلاحيات</value></data>
+  <data name="View Roles" xml:space="preserve"><value>عرض الأدوار</value></data>
+  <data name="user(s) assigned" xml:space="preserve"><value>مستخدم/مستخدمون مسندون</value></data>
+  <data name="View Users" xml:space="preserve"><value>عرض المستخدمين</value></data>
+  <data name="Role Detail" xml:space="preserve"><value>تفاصيل الدور</value></data>
+  <data name="Role ID" xml:space="preserve"><value>معرّف الدور</value></data>
+  <data name="Back to Roles" xml:space="preserve"><value>العودة إلى الأدوار</value></data>
+  <data name="Assigned Users" xml:space="preserve"><value>المستخدمون المسندون</value></data>
+  <data name="No users assigned to this role." xml:space="preserve"><value>لا يوجد مستخدمون مسندون إلى هذا الدور.</value></data>
+  <data name="Failed to assign role." xml:space="preserve"><value>تعذر إسناد الدور.</value></data>
+  <data name="Role assigned successfully." xml:space="preserve"><value>تم إسناد الدور بنجاح.</value></data>
+  <data name="Failed to remove role." xml:space="preserve"><value>تعذرت إزالة الدور.</value></data>
+  <data name="Role removed successfully." xml:space="preserve"><value>تمت إزالة الدور بنجاح.</value></data>
+  <data name="Back to Dashboard" xml:space="preserve"><value>العودة إلى لوحة الإدارة</value></data>
+  <data name="Admin" xml:space="preserve"><value>مسؤول</value></data>
+  <data name="Create account" xml:space="preserve"><value>إنشاء حساب</value></data>
+  <data name="Display Name" xml:space="preserve"><value>الاسم المعروض</value></data>
+  <data name="No roles found." xml:space="preserve"><value>لم يتم العثور على أدوار.</value></data>
+  <data name="Roles" xml:space="preserve"><value>الأدوار</value></data>
+  <data name="Teacher" xml:space="preserve"><value>المعلم</value></data>
+  <data name="User" xml:space="preserve"><value>المستخدم</value></data>
+  <data name="User Name" xml:space="preserve"><value>اسم المستخدم</value></data>
+  <data name="View all roles and assignments" xml:space="preserve"><value>عرض جميع الأدوار وتعييناتها</value></data>
+  <data name="View all users and their roles" xml:space="preserve"><value>عرض جميع المستخدمين وأدوارهم</value></data>
 </root>

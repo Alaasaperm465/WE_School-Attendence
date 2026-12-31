@@ -1,0 +1,120 @@
+@model AdminTeacherListViewModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> L
+
+@{
+    ViewData["Title"] = L["Admin Management"];
+}
+
+<div class="container-lg py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1>@L["Admin Management"]</h1>
+        <div class="btn-group gap-2">
+            <a asp-action="AddAdmin" class="btn btn-primary">@L["Add New Admin"]</a>
+            <a asp-action="AddUser" class="btn btn-primary">@L["Add New User"]</a>
+            <a asp-action="Users" class="btn btn-outline-secondary">@L["Manage Users"]</a>
+        </div>
+    </div>
+
+    <!-- Quick Links Section -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-6 col-lg-3">
+            <a href="@Url.Action("Authorization", "Admin")" class="text-decoration-none">
+                <div class="card h-100 border-primary">
+                    <div class="card-body">
+                        <h6 class="card-title text-primary">@L["User Authorizations"]</h6>
+                        <p class="card-text small text-muted">@L["View all users and their roles"]</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <a href="@Url.Action("Roles", "Admin")" class="text-decoration-none">
+                <div class="card h-100 border-success">
+                    <div class="card-body">
+                        <h6 class="card-title text-success">@L["Role Management"]</h6>
+                        <p class="card-text small text-muted">@L["View all roles and assignments"]</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <section class="card shadow-sm mb-4">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <h2 class="h5 mb-0">@L["Administrators"]</h2>
+            <a asp-action="AddAdmin" class="btn btn-sm btn-primary">@L["Add New Admin"]</a>
+        </div>
+        @if (!Model.Administrators.Any())
+        {
+            <div class="card-body">
+                <p class="text-muted mb-0">@L["No administrators found."]</p>
+            </div>
+        }
+        else
+        {
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>@L["Name"]</th>
+                            <th>@L["Email"]</th>
+                            <th>@L["Role"]</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var admin in Model.Administrators)
+                        {
+                            <tr>
+                                <td>@admin.DisplayName</td>
+                                <td>@admin.Email</td>
+                                <td><span class="badge bg-danger">@L["Admin"]</span></td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </section>
+
+    @if (!Model.Teachers.Any())
+    {
+        <div class="alert alert-info">
+            @L["No teachers found. Create a user with Teacher role first."]
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead class="table-light">
+                    <tr>
+                        <th>@L["Teacher Name"]</th>
+                        <th>@L["Email"]</th>
+                        <th>@L["Assigned Classes"]</th>
+                        <th>@L["Actions"]</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var teacher in Model.Teachers)
+                    {
+                        <tr>
+                            <td>
+                                <div class="fw-medium">@teacher.DisplayName</div>
+                            </td>
+                            <td>@teacher.Email</td>
+                            <td>
+                                <span class="badge bg-info">@teacher.AssignedClassCount @L["class(es)"]</span>
+                            </td>
+                            <td>
+                                <a asp-action="AssignClasses" asp-route-teacherId="@teacher.Id" class="btn btn-sm btn-outline-primary">
+                                    @L["Assign Classes"]
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

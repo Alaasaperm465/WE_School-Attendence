@@ -1,0 +1,55 @@
+@model RoleDetailViewModel
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> L
+
+@{
+    ViewData["Title"] = L["Role Detail"];
+}
+
+<div class="container-lg py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1>@Model.Name</h1>
+            <p class="text-muted">@L["Role ID"]: <code>@Model.Id</code></p>
+        </div>
+        <a asp-action="Roles" class="btn btn-outline-secondary">@L["Back to Roles"]</a>
+    </div>
+
+    <div class="card">
+        <div class="card-header bg-light">
+            <h5 class="mb-0">@L["Assigned Users"] (@Model.Users.Count)</h5>
+        </div>
+        @if (!Model.Users.Any())
+        {
+            <div class="card-body">
+                <p class="text-muted text-center">@L["No users assigned to this role."]</p>
+            </div>
+        }
+        else
+        {
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>@L["User Name"]</th>
+                            <th>@L["Email"]</th>
+                            <th>@L["Display Name"]</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var user in Model.Users)
+                        {
+                            <tr>
+                                <td>
+                                    <code>@user.UserName</code>
+                                </td>
+                                <td>@user.Email</td>
+                                <td class="fw-medium">@user.DisplayName</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </div>
+</div>

@@ -9,4 +9,9 @@ public sealed class ApplicationUser : IdentityUser
     public string DisplayName { get; set; } = string.Empty;
 
     public ICollection<SchoolClass> Classes { get; set; } = new List<SchoolClass>();
+
+    /// <summary>
+    /// User roles for authorization
+    /// </summary>
+    public ICollection<UserRole> Roles { get; set; } = new List<UserRole>();
 }

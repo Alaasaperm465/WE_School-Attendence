@@ -13,6 +13,11 @@
         },
         "runtime": {
           "We School.dll": {}
+        },
+        "resources": {
+          "ar/We School.resources.dll": {
+            "locale": "ar"
+          }
         }
       },
       "Azure.Core/1.50.0": {
@@ -1024,7 +1029,8 @@
       "BAL/1.0.0": {
         "dependencies": {
           "ClosedXML": "0.105.1",
-          "DAL": "1.0.0"
+          "DAL": "1.0.0",
+          "Microsoft.EntityFrameworkCore": "10.0.16"
         },
         "runtime": {
           "BAL.dll": {

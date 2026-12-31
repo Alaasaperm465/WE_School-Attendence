@@ -1,6 +1,7 @@
 using System.Security.Claims;
 using BAL.DTOs;
 using BAL.Interfaces;
+using DAL.Entities;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
@@ -39,7 +40,7 @@ public sealed class AttendanceController(
                 StudentId = record.StudentId,
                 StudentName = record.StudentName,
                 StudentCode = record.StudentCode,
-                Status = record.Status,
+                Status = record.Status ?? AttendanceStatus.Present,
                 Note = record.Note
             }).ToList();
         }
